@@ -196,12 +196,4 @@ This project explores:
 
 ---
 
-# Author
 
-Titiksha Kamana
-
----
-
-# License
-
-This project is intended for educational and research purposes.
